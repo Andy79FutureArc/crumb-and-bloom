@@ -1,0 +1,16 @@
+{
+  "frameCount": 343,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24.0,
+  "duration": 14.291667,
+  "filenamePattern": "frame-{index:04d}.webp",
+  "startIndex": 1,
+  "format": "webp",
+  "source": "final-animation.mp4",
+  "sourceResolution": [
+    1920,
+    1080
+  ],
+  "totalBytes": 36921088
+}

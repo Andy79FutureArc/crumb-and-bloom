@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" fill="none" role="img" aria-labelledby="crumb-bloom-logo-title">
+  <title id="crumb-bloom-logo-title">Crumb &amp; Bloom Bakery</title>
+  <path d="M18 14L29 25L18 36L7 25L18 14Z" fill="#FFF5E8" />
+  <text x="40" y="31" fill="#FFFDF9" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="600" letter-spacing="-0.4">Crumb <tspan font-style="italic" font-size="20" font-weight="400">&amp;</tspan> Bloom</text>
+  <text x="144" y="47" text-anchor="middle" fill="#FFF5E8" fill-opacity="0.82" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" letter-spacing="4.2">BAKERY</text>
+</svg>
